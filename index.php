@@ -8,10 +8,10 @@
 <body>
     <p>Bienvenido a la billetera virtual</p>
     <h1>MONEDERO VIRTUAL </h1>
-    <BUTTon>inicio de sesion</BUTTon>
     <h3>Usuario:</h3>
     <input type="text" name="usuario" id="usuario">
     <h3>Contraseña:</h3>
     <input type="text" name="contraseña" id="contraseña">
+    <button>inicio de sesion</button>
 </body>
 </html>
